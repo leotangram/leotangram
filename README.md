@@ -30,14 +30,14 @@ My focus isn't just writing code; it's defining **how** software is built across
 ### 🚀 Personal Projects & Ventures
 When I'm not defining architecture for enterprises, I act as an **Indie Hacker**, combining my background in Music Production with Full Stack Engineering.
 
-#### [🎵 Music Chords Sync](https://github.com/leotangram/music-chords-public) (Founder & Lead Developer)
+#### [🎵 Music Chords Sync](https://github.com/leotangram/music-chords-showcase) (Founder & Lead Developer)
 > *A real-time setlist synchronization platform for live bands.*
 >
 > This is my main personal venture. It solves the chaos of live performances by syncing tablets in real-time.
 > * **Why it matters:** I built this using strict **Clean Architecture**, **NestJS WebSockets** and **Redis** to demonstrate that personal projects can (and should) have enterprise-grade quality.
 
 <div align="center">
-  <a href="https://github.com/leotangram/music-chords-public">
+  <a href="https://github.com/leotangram/music-chords-showcase">
     <img src="https://img.shields.io/badge/View_Project_Architecture-black?style=for-the-badge&logo=github" height="40" />
   </a>
 </div>
